@@ -1,0 +1,85 @@
+h1 {display: flex;
+    justify-content: center;
+    color: green;
+
+}
+
+section {display: flex;
+    justify-content: center;
+
+
+}
+.contenedor {
+  display: grid;
+  grid-template-columns: 1fr ;
+  gap: 10px;
+}
+
+.coh {
+   
+  background-color: rgb(115, 189, 18);
+  padding: 20px;
+}
+
+ body {
+  border: 5px solid black;
+  margin: 20px;
+  padding: 20px;
+  background-color: rgb(20, 131, 168);
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+input,
+textarea,
+button {
+  width: 150px;
+  padding: 4px;
+  font-size: 10px;
+}
+img {
+  width: 150px;
+  height: auto;
+}
+
+.redes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 20px;
+}
+
+.redes a {
+  text-decoration: none;
+  color: white;
+  background-color: black;
+
+  padding: 8px 15px;
+  border-radius: 10px;
+}
+
+footer {
+  margin-top: 30px;
+  padding: 20px;
+
+  background-color: black;
+  color: white;
+
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+
